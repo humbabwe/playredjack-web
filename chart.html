@@ -6,6 +6,11 @@
   <title>Blackjack Basic Strategy Chart (6-Deck, S17) | redjack</title>
   <meta name="description" content="Free blackjack basic strategy chart for 6-deck games: hard totals, soft totals, and pairs. Interactive practice mode and a printable version." />
   <link rel="canonical" href="https://www.playredjack.com/chart.html" />
+  <link rel="alternate" hreflang="en" href="https://www.playredjack.com/chart.html" />
+  <link rel="alternate" hreflang="es" href="https://www.playredjack.com/es/chart.html" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://www.playredjack.com/zh-hans/chart.html" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://www.playredjack.com/zh-hant/chart.html" />
+  <link rel="alternate" hreflang="x-default" href="https://www.playredjack.com/chart.html" />
   <meta name="theme-color" content="#c0152a" />
   <meta name="apple-itunes-app" content="app-id=6762048051" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
@@ -13,6 +18,10 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="redjack" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_LA" />
+  <meta property="og:locale:alternate" content="zh_CN" />
+  <meta property="og:locale:alternate" content="zh_TW" />
   <meta property="og:title" content="Blackjack Basic Strategy Chart (6-Deck, S17) | redjack" />
   <meta property="og:description" content="Free blackjack basic strategy chart for 6-deck games: hard totals, soft totals, and pairs. Interactive practice mode and a printable version." />
   <meta property="og:url" content="https://www.playredjack.com/chart.html" />
@@ -24,7 +33,21 @@
   <meta name="twitter:title" content="Blackjack Basic Strategy Chart (6-Deck, S17) | redjack" />
   <meta name="twitter:description" content="Free blackjack basic strategy chart for 6-deck games: hard totals, soft totals, and pairs. Interactive practice mode and a printable version." />
   <meta name="twitter:image" content="https://www.playredjack.com/og-image.png" />
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Blackjack Basic Strategy Chart", "description": "Free blackjack basic strategy chart for 6-deck games: hard totals, soft totals, and pairs. Interactive practice mode and a printable version.", "url": "https://www.playredjack.com/chart.html"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Blackjack Basic Strategy Chart (6-Deck, S17)", "description": "Free blackjack basic strategy chart for 6-deck games: hard totals, soft totals, and pairs. Interactive practice mode and a printable version.", "inLanguage": "en", "url": "https://www.playredjack.com/chart.html"}</script>
+  <script>
+    var RJ_LANG = 'en', RJ_PAGE = 'chart.html', RJ_PATHS = {"en": "/", "es": "/es/", "zh-Hans": "/zh-hans/", "zh-Hant": "/zh-hant/"};
+    function rjSave(l) { try { localStorage.setItem('rj-lang', l); localStorage.setItem('rj_lang', l); } catch (e) {} }
+    function rjPref() {
+      try { var s = localStorage.getItem('rj-lang') || localStorage.getItem('rj_lang'); if (s && RJ_PATHS[s]) return s; } catch (e) {}
+      var b = navigator.language || '';
+      if (b.indexOf('zh-Hant') === 0 || b === 'zh-TW' || b === 'zh-HK' || b === 'zh-MO') return 'zh-Hant';
+      if (b.indexOf('zh') === 0) return 'zh-Hans';
+      if (b.indexOf('es') === 0) return 'es';
+      return 'en';
+    }
+    // English pages send visitors who chose (or whose phone uses) another language to that version
+    if (RJ_LANG === 'en') { var rjP = rjPref(); if (rjP !== 'en') location.replace(RJ_PATHS[rjP] + RJ_PAGE); }
+  </script>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html, body { overflow-x: hidden; max-width: 100%; }
@@ -749,7 +772,6 @@
 
     function setLang(lang) {
       currentLang = lang;
-      localStorage.setItem('rj_lang', lang);
       document.documentElement.lang = lang;
 
       document.querySelectorAll('.lang-btn').forEach((btn, i) => {
@@ -1004,7 +1026,7 @@
 
     // ── Init ──────────────────────────────────────────────────────────────────
     (function init() {
-      const lang = detectLang();
+      const lang = RJ_LANG;
       currentLang = lang;
       document.documentElement.lang = lang;
       document.querySelectorAll('.lang-btn').forEach((btn, i) => {
@@ -1015,5 +1037,16 @@
     })();
   </script>
 
+  <script>
+    // Language buttons go to that language's version of this page
+    (function () {
+      var orig = window.setLang;
+      window.setLang = function (l) {
+        if (l === RJ_LANG) return orig ? orig(l) : undefined;
+        rjSave(l);
+        location.href = RJ_PATHS[l] + RJ_PAGE;
+      };
+    })();
+  </script>
 </body>
 </html>

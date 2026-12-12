@@ -1,7 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://www.playredjack.com/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://www.playredjack.com/es/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://www.playredjack.com/zh-hans/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://www.playredjack.com/zh-hant/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://www.playredjack.com/guide.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://www.playredjack.com/es/guide.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://www.playredjack.com/zh-hans/guide.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://www.playredjack.com/zh-hant/guide.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://www.playredjack.com/chart.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://www.playredjack.com/es/chart.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://www.playredjack.com/zh-hans/chart.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://www.playredjack.com/zh-hant/chart.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://www.playredjack.com/privacy.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://www.playredjack.com/es/privacy.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://www.playredjack.com/zh-hans/privacy.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://www.playredjack.com/zh-hant/privacy.html</loc><lastmod>2026-12-11</lastmod></url>
 </urlset>
